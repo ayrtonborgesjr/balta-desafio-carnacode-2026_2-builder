@@ -1,1 +1,4 @@
-<Solution />
+<Solution>
+  <Project Path="Report.Console/Report.Console.csproj" />
+  <Project Path="Report.Tests/Report.Tests.csproj" />
+</Solution>
